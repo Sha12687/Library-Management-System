@@ -1,0 +1,26 @@
+[
+    {
+        "title": "RUN AWAY",
+        "author": "RUNNER",
+        "isbn": "9211",
+        "IsAvaliable": false
+    },
+    {
+        "title": "BOOK1",
+        "author": "BOOK1AUTHOR",
+        "isbn": "123",
+        "IsAvaliable": false
+    },
+    {
+        "title": "BOOK2",
+        "author": "BOOK2AUTHOR",
+        "isbn": "345",
+        "IsAvaliable": true
+    },
+    {
+        "title": "BOOK3 ",
+        "author": "BOOK3AUTHOR",
+        "isbn": "678",
+        "IsAvaliable": true
+    }
+]

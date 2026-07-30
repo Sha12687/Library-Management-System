@@ -1,0 +1,24 @@
+[
+    {
+        "member_id": 1234,
+        "name": "RITIKA MOSI",
+        "balance": 0,
+        "borrowed_books": [
+            "9211"
+        ]
+    },
+    {
+        "member_id": 345,
+        "name": "MEMBER1",
+        "balance": 0,
+        "borrowed_books": [
+            "123"
+        ]
+    },
+    {
+        "member_id": 678,
+        "name": "MEMBER2",
+        "balance": 0,
+        "borrowed_books": []
+    }
+]
